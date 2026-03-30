@@ -136,3 +136,8 @@ Accept the integration and observe the agent running.
 ---
 
 Developed by contributors to the BeeAI project, this initiative is part of the [Linux Foundation AI & Data program](https://lfaidata.foundation/projects/). Its development follows open, collaborative, and community-driven practices.
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/i-am-bee-acp-mcp).
+
